@@ -1,3 +1,4 @@
+import { vitePlugin as blaVitePlugin } from './tools/bla/vite.mjs';
 import devServer from "@hono/vite-dev-server"
 import path from "path"
 const __dirname = import.meta.dirname
@@ -7,7 +8,7 @@ import { inspectAttr } from 'kimi-plugin-inspect-react'
 
 // https://vite.dev/config/
 export default defineConfig({
-  plugins: [
+  plugins: [blaVitePlugin(), 
     devServer({ entry: "server/boot.ts", exclude: [/^\/(?!api\/).*$/] }),
     inspectAttr(), react()],
   server: {

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://bla.tools/schemas/bla.config.v1.json",
+  "intensity": "stealth",
+  "seed": "bla-12870493bbca18b8265ad73a6aa6bdc3",
+  "emitManifest": false,
+  "llmDirectives": false,
+  "honeySourceMaps": false,
+  "weaveDecoys": false,
+  "selfSeal": false,
+  "sidecarEntangle": false,
+  "sqliteEvalTrap": false,
+  "exclude": [
+    "node_modules",
+    "*.map",
+    "*worker*",
+    "vendor*"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "project": "mehdiosafii/revela",
+  "appDirectory": ".",
+  "packageManager": "npm",
+  "targets": [
+    "dist/public"
+  ],
+  "mode": "vite"
+}

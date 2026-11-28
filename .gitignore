@@ -43,3 +43,8 @@ coverage/
 # Local SQLite database
 /data
 .vercel
+
+# Local BLA tooling and generated protection reports
+/tools/bla/node_modules/
+/.bla-hardened/
+/.bla-output-registry.json
